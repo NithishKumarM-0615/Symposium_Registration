@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hill Station E-Pass Registration</title>
+    <link rel="stylesheet" href="reg.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Hill Station E-Pass Registration</h2>
+
+    <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Mobile Number</label>
+        <input type="tel" placeholder="Enter mobile number" required>
+
+        <label>Email ID</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Aadhaar Number</label>
+        <input type="text" placeholder="Enter Aadhaar Number">
+
+        <label>Select Destination</label>
+        <select required>
+            <option value="">--Select Destination--</option>
+            <option>Ooty (Nilgiris)</option>
+            <option>Kodaikanal</option>
+            <option>Coonoor</option>
+            <option>Kotagiri</option>
+        </select>
+
+        <label>Purpose of Visit</label>
+        <select required>
+            <option value="">--Select Purpose--</option>
+            <option>Tourism</option>
+            <option>Business</option>
+            <option>Family Visit</option>
+            <option>Other</option>
+        </select>
+
+        <label>Vehicle Registration Number</label>
+        <input type="text" placeholder="TN00AB1234" required>
+
+        <label>Vehicle Type</label>
+        <select required>
+            <option>Car</option>
+            <option>Bike</option>
+            <option>Van</option>
+            <option>Bus</option>
+        </select>
+
+        <label>Fuel Type</label>
+        <select>
+            <option>Petrol</option>
+            <option>Diesel</option>
+            <option>Electric</option>
+            <option>CNG</option>
+        </select>
+
+        <label>Number of Passengers</label>
+        <input type="number" min="1" max="20">
+
+        <label>Date of Entry</label>
+        <input type="date" required>
+
+        <label>Date of Exit</label>
+        <input type="date" required>
+
+        <label>Place of Stay</label>
+        <input type="text" placeholder="Hotel / Resort Name">
+
+        <label>Permanent Address</label>
+        <textarea rows="4" placeholder="Enter address"></textarea>
+
+        <label>Upload ID Proof</label>
+        <input type="file">
+
+        <button type="submit">Apply E-Pass</button>
+        <button type="reset">Reset</button>
+    </form>
+</div>
+
+</body>
+</html>
